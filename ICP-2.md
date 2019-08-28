@@ -9,7 +9,7 @@
 
 2. Counting the frequency of words in given text file that starts with letter ‘a’
 
-**Java code used -** [https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP2/Source/wordcounta.java](Code)
+**Java code used -** [Code](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP2/Source/wordcounta.java)
 
 **Output -**
 ![Question 2 Output](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP2/Documentation/hue%20question%202.PNG)
