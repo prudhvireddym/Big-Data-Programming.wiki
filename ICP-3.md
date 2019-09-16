@@ -19,7 +19,6 @@ Here we give 2 input files consisting of 2 matrices for example the first matrix
 * Next the reduce function uses the output of map function to produce key value pairs and producing the required output to HDFS.
 
 ## Output
-https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP3/Documentation/Output/Output.PNG
-
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP3/Documentation/Output/Output.PNG)
 
 
