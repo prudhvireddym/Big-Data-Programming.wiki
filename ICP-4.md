@@ -2,7 +2,7 @@
 ### Q4 : List all distributors who have this difference, along with the year and the difference which they have in that year.
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP4/Documentation/Petrol%20Query%204.PNG)
 
-#Problem 2 : Olympics
+# Problem 2 : Olympics
 ### Q5 : Which country got medals for Shooting, year wise classification?
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP4/Documentation/Olympics%20Querey%205A.PNG)
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP4/Documentation/Olympics%20Querey%205B.PNG)
