@@ -47,7 +47,21 @@ MYSQL,Sqoop,Hive
 1. Creating and importing stocks table
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%205/Documentation/Q3-1.Stocks%20Creation.PNG)
 
-2. Word Count on shakesphere
+2. Word Count on shakespeare
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%205/Documentation/stocks%20wordcount.jpg)
 
+3. Computer Statistics
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/Stocks%20Statistics.jpg)
 
+4. Pattern Matching
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%205/Documentation/Pattern_matching.jpg)
+
+## Configurations used for SQL:
+
+* Launch mysql service using command : sudo service mysqld start.
+
+* Enter the Mysql shell using command : mysql -u root -pcloudera.
+
+## Limitations
+
+* Implementation Of complex data types in hive
