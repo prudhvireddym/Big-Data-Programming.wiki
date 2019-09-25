@@ -1,5 +1,3 @@
-In this ICP we have 3 use cases that are 
-
 ## Scoop
 In this in-class programming Sqoop is used for transferring the tables from relational MySQL to Hadoop and Hive. Also we consider a dataset  and queries for wordcount, identifying patterns using regular expressions and finding out the statistics of that data. 
 
