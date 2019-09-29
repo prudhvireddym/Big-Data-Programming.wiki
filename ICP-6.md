@@ -12,23 +12,34 @@ The column names for the mo9vies have been modified as below to make it compatib
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/Filims%20headings.PNG)
 
 ## Queries - Books
-1. ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/books-scifi.PNG)
+1. Scifi Books
+ ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/books-scifi.PNG)
 
-2. ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/books2-%20Price%206%20to%208%20and%20author%20issac.PNG)
+2. Price is between 6 to 8 and author is issac
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/books2-%20Price%206%20to%208%20and%20author%20issac.PNG)
 
-3. ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/books3-author%20george.PNG)
+3. Whose author is george
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/books3-author%20george.PNG)
 
-4. ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/books4-Proximity.PNG)
+4. Proximity Search
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/books4-Proximity.PNG)
 
-5. ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/books5-In%20Stock%20false.PNG)
+5. Books which are not in stock
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/books5-In%20Stock%20false.PNG)
 
 ## Queries - Filims
-1. ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/filims1-Thriller.PNG)
 
-2. ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/filims2-Name%20Iron.PNG)
+1. All Thriller movies
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/filims1-Thriller.PNG)
 
-3. ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/filims3-Release%20between%202003%20%26%202005.PNG)
+2. Movies whose name has iron in it
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/filims2-Name%20Iron.PNG)
 
-4. ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/filims4-Davis.PNG)
+3. Which are released between 2003 and 2005
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/filims3-Release%20between%202003%20%26%202005.PNG)
 
-5. ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/filims5-%20Released%20on%20day.PNG)
+4. Author name is Davis
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/filims4-Davis.PNG)
+
+5. Released on a given day
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%206/Documentation/filims5-%20Released%20on%20day.PNG)
