@@ -23,7 +23,7 @@ The Apache Cassandra database is the right choice when you need scalability and 
 **CQL File:**
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%207/Documentation/LAB%207%20SS6.PNG)
 
-**Queries Output:**
+**5 Queries Output:**
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%207/Documentation/LAB%207%20SS3.PNG)
 
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%207/Documentation/LAB%207%20SS4.PNG)
