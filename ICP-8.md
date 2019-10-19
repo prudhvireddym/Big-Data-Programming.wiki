@@ -48,3 +48,17 @@ algorithm applies map to split out each key and value from the input read text f
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%208/Documentation/Grouping%20With%20Manager%20-%20Output.png)
 
 
+## Secondary Sorting
+Here the algorithm reads the key values based values and then maps to the RDD using trasnformation logic map and then followed by the usage of the list to club the values with same key and then sort them out before writing to the final output.
+
+**Inputs:**
+
+![](https://raw.githubusercontent.com/charantej224/icp8_bigdata_hadoop_spark/master/images/in_secondary_Screenshot%20from%202019-10-15%2018-09-04.png)
+
+**Code:**
+
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%208/Documentation/Secondory%20Sorting.PNG)
+
+**Output:**
+
+![](https://raw.githubusercontent.com/charantej224/icp8_bigdata_hadoop_spark/master/images/out_secondary_Screenshot%20from%202019-10-15%2018-09-45.png)
