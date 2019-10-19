@@ -9,9 +9,11 @@ Write a spark program with an interesting use case using text data as the input 
  The algorithm applies transformations like flatmap and map to do the mapper part adding 1 against all the words, which then uses transformation as reduceByKey to further reduce and do the count. Actions would be it saves files as text.
 
 **Input:**
+
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%208/Documentation/Wordcount%20input.PNG)
 
 **Output:**
+
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%208/Documentation/Worcount%20Output.png)
 
 ## Inverted Index
@@ -20,12 +22,15 @@ Algorithm:
 algorithm reads the stop words and then applies filter to not count these stop words and then read the whole pages of the files and then map one against other to get the final word repetitions level in each file and then finally maps the word, repetitions and file name.
 
 **Input:**
+
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%208/Documentation/Inverted%20Index.png)
 
 **Code:**
+
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%208/Documentation/InvertedIndex.PNG)
 
 **Output:**
+
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%208/Documentation/Inverted%20Index%20Output.png)
 
 
@@ -35,9 +40,11 @@ Algorithm:
 algorithm applies map to split out each key and value from the input read text file and then applies groupByKey to map the reporting employees to the managers.
 
 **Inputs:**
+
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%208/Documentation/Grouping%20With%20Manager.png)
 
 **Output:**
+
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%208/Documentation/Grouping%20With%20Manager%20-%20Output.png)
 
 
