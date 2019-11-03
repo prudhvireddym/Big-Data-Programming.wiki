@@ -26,6 +26,23 @@ SQLContext is your gateway to SparkSQL. Here is how you create a SQLContext usin
 
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%2010/Documentation/DataFrame%20Output%206.PNG)
 
+##  USE CASE 2 OUTPUT
+
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%2010/Documentation/DataFrame%20Output%20Part%202-1.PNG)
+
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%2010/Documentation/DataFrame%20Output%20Part%202-2.PNG)
+
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%2010/Documentation/DataFrame%20Output%20Part%202-3.PNG)
+
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%2010/Documentation/DataFrame%20Output%20Part%202-4.PNG)
+
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%2010/Documentation/DataFrame%20Output%20Part%202-5.PNG)
+
+## REFERENCES
+
+* https://stackoverflow.com/questions/51689460/select-specific-columns-from-spark-dataframe
+* https://jaceklaskowski.gitbooks.io/mastering-spark-sql/spark-sql-aggregate-functions.html
+
 
 
 
