@@ -38,6 +38,14 @@ SQLContext is your gateway to SparkSQL. Here is how you create a SQLContext usin
 
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%2010/Documentation/DataFrame%20Output%20Part%202-5.PNG)
 
+## BONUS CODE
+
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%2010/Documentation/Bonus.PNG)
+
+## BONUS OUTPUT
+
+![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/ICP%2010/Documentation/Bonus%20Output.PNG)
+
 ## REFERENCES
 
 * https://stackoverflow.com/questions/51689460/select-specific-columns-from-spark-dataframe
