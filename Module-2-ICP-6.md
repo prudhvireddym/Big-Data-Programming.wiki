@@ -9,7 +9,7 @@ GraphFrames represent graphs: vertices (e.g., users) and edges (e.g., relationsh
 
 GraphFrames also provide powerful tools for running queries and standard graph algorithms. With GraphFrames, you can easily search for patterns within graphs, find important vertices, and more. Refer to the User Guide for a full list of queries and algorithms.
 
-## Use Case 1
+## Use Case
 
 ![](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Module%202%20ICP%206/Images/Program%201.PNG)
 
